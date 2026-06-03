@@ -31,6 +31,7 @@ SPDX-License-Identifier: MIT
 
 /** @file calculadora.h
  ** @brief Definiciones e interfaz de la calculadora abstracta usando el patrón estrategia.
+ ** @author Alarcon Rocio.
  **/
 
 /* === Headers files inclusions ==================================================================================== */

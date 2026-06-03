@@ -28,6 +28,7 @@ SPDX-License-Identifier: MIT
 
 /** @file main.c
  ** @brief programa principal para probar la calculadora abstracta.
+ ** @author Alarcon Rocio.
  **/
 
 /* === Headers files inclusions ================================================================ */

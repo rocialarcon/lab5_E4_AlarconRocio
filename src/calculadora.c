@@ -28,6 +28,7 @@ SPDX-License-Identifier: MIT
 
 /** @file calculadora.c
  ** @brief Implementacion de la calculadora abstracta usando listas enlazadas.
+ ** @author Alarcon Rocio.
  **/
 
 /* === Headers files inclusions ================================================================ */
