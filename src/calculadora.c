@@ -158,25 +158,5 @@ int CalculatorCalculate(calculator_t calc, const char * expresion) {
     return 0;
 }
 
-int OperationAdd(int a, int b) {
-    return a + b;
-}
-
-int OperationSubtract(int a, int b) {
-    return a - b;
-}
-int OperationMultiply(int a, int b) {
-    return a * b;
-}
-
-int OperationDivide(int a, int b) {
-    if (b == 0)
-    {
-        return 0;
-    }
-    
-    return a / b;
-}
-
 
 /* === End of documentation ==================================================================== */

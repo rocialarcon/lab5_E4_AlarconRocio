@@ -42,11 +42,65 @@ SPDX-License-Identifier: MIT
 
 /* === Private function declarations =========================================================== */
 
+/**
+ * @brief Operacion que implementa la suma.
+ * @param a Primer operando.
+ * @param b Segundo operando.
+ * @return Resultado de la suma.
+ */
+static int OperationAdd(int a, int b);
+
+/**
+ * @brief Operacion que implementa la resta.
+ * @param a Primer operando.
+ * @param b Segundo operando.
+ * @return Resultado de la resta.
+ */
+static int OperationSubtract(int a, int b);
+
+/**
+ * @brief Funcion que implementa la multiplicacion.
+ * @param a Primer operando.
+ * @param b Segundo operando.
+ * @return el resultado de a * b.
+ */
+static int OperationMultiply(int a, int b);
+
+/**
+ * @brief Funcion que implementa la division.
+ * @param a Primer operando.
+ * @param b Segundo operando.
+ * @return el resultado de a / b devuelve 0 si hay division por cero).
+ */
+static int OperationDivide(int a, int b);
+
+
 /* === Private variable definitions ============================================================ */
 
 /* === Public variable definition  ============================================================= */
 
 /* === Private function definitions ============================================================ */
+
+static int OperationAdd(int a, int b) {
+    return a + b;
+}
+
+static int OperationSubtract(int a, int b) {
+    return a - b;
+}
+static int OperationMultiply(int a, int b) {
+    return a * b;
+}
+
+static int OperationDivide(int a, int b) {
+    if (b == 0)
+    {
+        return 0;
+    }
+    
+    return a / b;
+}
+
 
 /* === Public function implementation ========================================================== */
 

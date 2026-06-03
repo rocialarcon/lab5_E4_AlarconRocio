@@ -88,37 +88,6 @@ bool CalculatorAddOperation(calculator_t calc, char operador, operation_func_t f
  */
 int CalculatorCalculate(calculator_t calc, const char * expresion);
 
-/**
- * @brief Operacion que implementa la suma.
- * @param a Primer operando.
- * @param b Segundo operando.
- * @return Resultado de la suma.
- */
-int OperationAdd(int a, int b);
-
-/**
- * @brief Operacion que implementa la resta.
- * @param a Primer operando.
- * @param b Segundo operando.
- * @return Resultado de la resta.
- */
-int OperationSubtract(int a, int b);
-
-/**
- * @brief Funcion que implementa la multiplicacion.
- * @param a Primer operando.
- * @param b Segundo operando.
- * @return el resultado de a * b.
- */
-int OperationMultiply(int a, int b);
-
-/**
- * @brief Funcion que implementa la division.
- * @param a Primer operando.
- * @param b Segundo operando.
- * @return el resultado de a / b devuelve 0 si hay division por cero).
- */
-int OperationDivide(int a, int b);
 
 /* === End of conditional blocks =================================================================================== */
 
